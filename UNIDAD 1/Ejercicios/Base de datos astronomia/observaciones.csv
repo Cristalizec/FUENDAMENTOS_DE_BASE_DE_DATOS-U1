@@ -1,0 +1,51 @@
+"id_observacion","id_telescopio","objeto","fecha","condiciones","duracion_min"
+1,1,"Nebulosa de Orión","2024-01-05","Cielo despejado",120
+2,2,"Galaxia Andrómeda","2024-01-06","Excelente visibilidad",150
+3,3,"Júpiter","2024-01-07","Cielo despejado",60
+4,4,"Saturno","2024-01-08","Cielo parcialmente nublado",75
+5,5,"Marte","2024-01-09","Buena visibilidad",80
+6,6,"Venus","2024-01-10","Excelente visibilidad",45
+7,7,"Pléyades","2024-01-11","Cielo despejado",100
+8,8,"Nebulosa del Cangrejo","2024-01-12","Buena visibilidad",130
+9,9,"Galaxia del Remolino","2024-01-13","Cielo despejado",140
+10,10,"Nebulosa del Águila","2024-01-14","Excelente visibilidad",160
+11,11,"Luna","2024-01-15","Cielo despejado",40
+12,12,"Cometa Halley","2024-01-16","Cielo parcialmente nublado",90
+13,13,"Nebulosa Roseta","2024-01-17","Buena visibilidad",110
+14,14,"Cúmulo Omega Centauri","2024-01-18","Cielo despejado",150
+15,15,"Galaxia del Sombrero","2024-01-19","Excelente visibilidad",170
+16,16,"Nebulosa de la Tarántula","2024-01-20","Buena visibilidad",180
+17,17,"Satélite Europa","2024-01-21","Cielo despejado",70
+18,18,"Estrella Betelgeuse","2024-01-22","Excelente visibilidad",90
+19,19,"Galaxia Triángulo","2024-01-23","Cielo despejado",145
+20,20,"Nebulosa Cabeza de Caballo","2024-01-24","Buena visibilidad",155
+21,21,"Cúmulo M13","2024-01-25","Cielo despejado",125
+22,22,"Nebulosa del Velo","2024-01-26","Excelente visibilidad",165
+23,23,"Galaxia Centaurus A","2024-01-27","Buena visibilidad",150
+24,24,"Planeta Mercurio","2024-01-28","Cielo despejado",50
+25,25,"Nebulosa Carina","2024-01-29","Excelente visibilidad",175
+26,26,"Cúmulo M7","2024-01-30","Buena visibilidad",95
+27,27,"Galaxia NGC 1300","2024-01-31","Cielo despejado",160
+28,28,"Nebulosa Helix","2024-02-01","Excelente visibilidad",140
+29,29,"Cúmulo M22","2024-02-02","Buena visibilidad",115
+30,30,"Estrella Sirio","2024-02-03","Cielo despejado",60
+31,31,"Nebulosa Trífida","2024-02-04","Excelente visibilidad",155
+32,32,"Galaxia M81","2024-02-05","Buena visibilidad",145
+33,33,"Cúmulo M3","2024-02-06","Cielo despejado",125
+34,34,"Nebulosa IC 434","2024-02-07","Excelente visibilidad",150
+35,35,"Galaxia M104","2024-02-08","Buena visibilidad",160
+36,36,"Planeta Urano","2024-02-09","Cielo despejado",75
+37,37,"Planeta Neptuno","2024-02-10","Excelente visibilidad",80
+38,38,"Nebulosa del Anillo","2024-02-11","Buena visibilidad",130
+39,39,"Cúmulo M5","2024-02-12","Cielo despejado",120
+40,40,"Galaxia M51","2024-02-13","Excelente visibilidad",170
+41,41,"Nebulosa NGC 2392","2024-02-14","Buena visibilidad",140
+42,42,"Estrella Rigel","2024-02-15","Cielo despejado",65
+43,43,"Cúmulo M15","2024-02-16","Excelente visibilidad",135
+44,44,"Galaxia NGC 7331","2024-02-17","Buena visibilidad",155
+45,45,"Nebulosa NGC 281","2024-02-18","Cielo despejado",145
+46,46,"Galaxia NGC 4565","2024-02-19","Excelente visibilidad",165
+47,47,"Planeta Plutón","2024-02-20","Buena visibilidad",90
+48,48,"Nebulosa NGC 6357","2024-02-21","Cielo despejado",175
+49,49,"Cúmulo M2","2024-02-22","Excelente visibilidad",140
+50,50,"Galaxia M82","2024-02-23","Buena visibilidad",150
